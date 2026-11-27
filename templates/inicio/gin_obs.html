@@ -1,0 +1,69 @@
+{% include 'inicio/cabecera.html' %}
+
+<div class="container-fluid my-4 mt-5">
+    <div class="container text-center shadow bg-white rounded p-4 pt-5">
+        <h3 class="h3-responsive">Ginecología y Obstetricia</h3>
+        <h4 class="h4-responsive, lead">Principales Motivos de Consulta</h4>
+    </div>
+</div>
+<p style="text-align: center">
+    Ministerio de salud y protección social
+    <br>
+    <a href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3280-de-2018.pdf" target="_blank">Res 3280 de 2018 - </a>
+    <a href="https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No.%20051%20de%202023.pdf" target="_blank">Res 51 de 2023</a>
+</p>
+
+<!-- Tomado de https://getbootstrap.com/docs/5.3/components/navs-tabs/
+Al final de las tabs "JavaScript behavior" -->
+<!-- Inicia la tabs -->
+<div class="container mt-5">
+    <ul class="nav nav-tabs" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="advertencia-tab" data-bs-toggle="tab"
+                data-bs-target="#advertencia-tab-pane" type="button" role="tab" aria-controls="advertencia-tab-pane"
+                aria-selected="true">Advertencia</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="gineco-tab" data-bs-toggle="tab" data-bs-target="#gineco-tab-pane"
+                type="button" role="tab" aria-controls="gineco-tab-pane" aria-selected="false">Ginecología</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="obs-tab" data-bs-toggle="tab" data-bs-target="#obs-tab-pane" type="button"
+                role="tab" aria-controls="obs-tab-pane" aria-selected="false">Obstetricia</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="endocrino-tab" data-bs-toggle="tab" data-bs-target="#endocrino-tab-pane"
+                type="button" role="tab" aria-controls="endocrino-tab-pane"
+                aria-selected="false">Endocrinología</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="onco-tab" data-bs-toggle="tab" data-bs-target="#onco-tab-pane" type="button"
+                role="tab" aria-controls="onco-tab-pane" aria-selected="false">Oncologia</button>
+        </li>
+    </ul>
+    <div class="tab-content" id="myTabContent">
+        <div class="tab-pane fade show active" id="advertencia-tab-pane" role="tabpanel"
+            aria-labelledby="advertencia-tab" tabindex="0">
+            Texto de la advertencia...
+        </div>
+        <div class="tab-pane fade" id="gineco-tab-pane" role="tabpanel" aria-labelledby="gineco-tab" tabindex="0">
+            Temas del contenido de ginecología...</br>
+            <a class="nav-link" href="./miomatosis">- Miomatosis uterina</a>
+        </div>
+        <div class="tab-pane fade" id="obs-tab-pane" role="tabpanel" aria-labelledby="obs-tab" tabindex="0">
+            Temas del contenido dee obstetricia...</br>
+            <a class="nav-link" href="./preeclampsia">- Preeclampsia</a>
+        </div>
+        <div class="tab-pane fade" id="endocrino-tab-pane" role="tabpanel" aria-labelledby="endocrino-tab" tabindex="0">
+            Temas del contenido de endocrinologia...</br>
+            <a class="nav-link" href="./amenorreas">- Amenorreas</a>
+            <a class="nav-link" href="./cmn">- Ciclo menstrual normal</a>
+        </div>
+        <div class="tab-pane fade" id="onco-tab-pane" role="tabpanel" aria-labelledby="onco-tab" tabindex="0">
+            Temas del contenido de onco...
+        </div>
+    </div>
+</div>
+<!-- Fin de la tabs -->
+
+{% include 'inicio/pie.html' %}

@@ -1,0 +1,1430 @@
+{% include 'inicio/cabecera.html' %}
+
+<div class="container-fluid">
+    <div class="container text-center shadow bg-white rounded p-4 pt-4">
+        <h3 class="h3-responsive">Ginecología y Obstetricia</h3>
+        <h4 class="h3-responsive, lead">Procesos</h4>
+    </div>
+</div>
+<div>
+    <p style="text-align: center">
+        <a href="https://docs.google.com/spreadsheets/d/16teCh1rJwVilTYbDOdUvcisvDaRX7vwyx3MwgqaoJGI/edit?usp=sharing" target="_blank">cc2023 - </a>
+        <a href="https://docs.google.com/spreadsheets/d/1bgVSWF0OAN13ZHqf3gG7Lsje-zOfPtgPDnTDKHkyzyg/edit?usp=sharing" target="_blank">cc2024</a>
+    </p>
+</div>
+
+<!-- Tomado de BD: Tabs Basic example: https://mdbootstrap.com/docs/standard/navigation/tabs/ -->
+<!-- Tomado de BD: Accordion-collapse Basisc example: https://mdbootstrap.com/docs/standard/components/accordion/ En el button le coloque aria-expanded="false", para que todo esté cerrado-->
+
+<!-- Tabs navs -->
+<ul class="nav nav-tabs mb-3 py-2" id="ex1" role="tablist">
+    <li class="nav-item" role="presentation">
+        <a class="nav-link active" id="ex1-tab-1" data-mdb-toggle="tab" href="#ex1-tabs-1" role="tab"
+            aria-controls="ex1-tabs-1" aria-selected="false">Agendas</a>
+    </li>
+    <li class="nav-item" role="presentation">
+        <a class="nav-link" id="ex1-tab-2" data-mdb-toggle="tab" href="#ex1-tabs-2" role="tab"
+            aria-controls="ex1-tabs-2" aria-selected="false">Revista</a>
+    </li>
+    <li class="nav-item" role="presentation">
+        <a class="nav-link" id="ex1-tab-3" data-mdb-toggle="tab" href="#ex1-tabs-3" role="tab"
+            aria-controls="ex1-tabs-3" aria-selected="false">C info</a>
+    </li>
+    <li class="nav-item" role="presentation">
+        <a class="nav-link" id="ex1-tab-4" data-mdb-toggle="tab" href="#ex1-tabs-4" role="tab"
+            aria-controls="ex1-tabs-4" aria-selected="false">Desc qx</a>
+    </li>
+    <li class="nav-item" role="presentation">
+        <a class="nav-link" id="ex1-tab-5" data-mdb-toggle="tab" href="#ex1-tabs-5" role="tab"
+            aria-controls="ex1-tabs-5" aria-selected="false">R salida</a>
+    </li>
+    <li class="nav-item" role="presentation">
+        <a class="nav-link" id="ex1-tab-6" data-mdb-toggle="tab" href="#ex1-tabs-5" role="tab"
+            aria-controls="ex1-tabs-6" aria-selected="false">CExterna</a>
+    </li>
+</ul>
+<!-- Tabs navs -->
+
+<!-- Tabs content -->
+<div class="tab-content" id="ex1-content">
+    <div class="tab-pane fade show active" id="ex1-tabs-1" role="tabpanel" aria-labelledby="ex1-tab-1">
+        Tabla de contenido 1 "Agenda"
+        <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                        <!-- Accordion Item #1 -->
+                        Hospitalización y refuerzo quirúrgico
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                    data-mdb-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <!-- Contenido del acordeón Item #1 -->
+                        <div class="row justify-content-center">
+                            <iframe
+                                src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;ctz=America%2FBogota&amp;src=ZnZhc3BodnJhaTFxN2IzNmE1b2lzZ29pYmdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;color=%23cccccc"
+                                style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        <!-- Accordion Item #2 -->
+                        Sala de partos
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                    data-mdb-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <!-- Contenido del acordeón Item #2 -->
+                        <div class="row justify-content-center">
+                            <iframe
+                                src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;ctz=America%2FBogota&amp;src=bGM5YWt0cDRkaTYxaGppdG1qcmc4MzZldGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;color=%23cccccc"
+                                style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        <!-- Accordion Item #3 -->
+                        Consulta externa
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                    data-mdb-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <!-- Contenido del acordeón Item #3 -->
+                        <div class="row justify-content-center">
+                            <iframe
+                                src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;ctz=America%2FBogota&amp;src=aHVkbmdpbmVjb0BnbWFpbC5jb20&amp;color=%23cccccc"
+                                style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFour">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        <!-- Accordion Item #4 -->
+                        Cirugía programada
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                    data-mdb-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <!-- Contenido del acordeón Item #4 -->
+                        <div class="row justify-content-center">
+                            <iframe
+                                src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;ctz=America%2FBogota&amp;src=YWY0bGhpNGwwa3NlNmplZzV2a3A2M2I2a2NAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;color=%23cccccc"
+                                style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade" id="ex1-tabs-2" role="tabpanel" aria-labelledby="ex1-tab-2">
+        Tabla de contenido 2 "Revista Médica Obstetricia"
+        <div class="accordion" id="accordionExample2">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwenty">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwenty" aria-expanded="false" aria-controls="collapseTwenty">
+                        Accordion Item #20
+                    </button>
+                </h2>
+                <div id="collapseTwenty" class="accordion-collapse collapse" aria-labelledby="headingTwenty"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido twenty</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwentyOne">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwentyOne" aria-expanded="false" aria-controls="collapseTwentyOne">
+                        Accordion Item #21
+                    </button>
+                </h2>
+                <div id="collapseTwentyOne" class="accordion-collapse collapse" aria-labelledby="headingTwentyOne"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido TwentyOne</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwentyTwo">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwentyTwo" aria-expanded="false" aria-controls="collapseTwentyTwo">
+                        Accordion Item #22
+                    </button>
+                </h2>
+                <div id="collapseTwentyTwo" class="accordion-collapse collapse" aria-labelledby="headingTwentyTwo"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido TwentyTwo</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwentyThree">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwentyThree" aria-expanded="false"
+                        aria-controls="collapseTwentyThree">
+                        Accordion Item #23
+                    </button>
+                </h2>
+                <div id="collapseTwentyThree" class="accordion-collapse collapse" aria-labelledby="headingTwentyThree"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido TwentyThree</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwentyFour">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwentyFour" aria-expanded="false"
+                        aria-controls="collapseTwentyFour">
+                        Accordion Item #24
+                    </button>
+                </h2>
+                <div id="collapseTwentyFour" class="accordion-collapse collapse" aria-labelledby="headingTwentyFour"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido TwentyFour</p>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-info">
+            Tabla de contenido 2 "Revista médica Ginecología"
+            <hr class="bg-info">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwentyFive">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwentyFive" aria-expanded="false"
+                        aria-controls="collapseTwentyFive">
+                        Accordion Item #25
+                    </button>
+                </h2>
+                <div id="collapseTwentyFive" class="accordion-collapse collapse" aria-labelledby="headingTwentyFive"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido TwentyFive</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwentySix">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwentySix" aria-expanded="false"
+                        aria-controls="collapseTwentySix">
+                        Accordion Item #26
+                    </button>
+                </h2>
+                <div id="collapseTwentySix" class="accordion-collapse collapse" aria-labelledby="headingTwentySix"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido TwentySix</p>
+                    </div>
+                </div>
+            </div><div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwentySeven">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwentySeven" aria-expanded="false"
+                        aria-controls="collapseTwentySeven">
+                        Accordion Item #27
+                    </button>
+                </h2>
+                <div id="collapseTwentySeven" class="accordion-collapse collapse" aria-labelledby="headingTwentySeven"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido TwentySeven</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwentyEight">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwentyEight" aria-expanded="false"
+                        aria-controls="collapseTwentyEight">
+                        Accordion Item #28
+                    </button>
+                </h2>
+                <div id="collapseTwentyEight" class="accordion-collapse collapse" aria-labelledby="headingTwentyEight"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido TwentyEight</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwentyNine">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTwentyNine" aria-expanded="false"
+                        aria-controls="collapseTwentyNine">
+                        Accordion Item #29
+                    </button>
+                </h2>
+                <div id="collapseTwentyNine" class="accordion-collapse collapse" aria-labelledby="headingTwentyNine"
+                    data-mdb-parent="#accordionExample2">
+                    <div class="accordion-body">
+                        <p>Contenido TwentyNine</p>
+                    </div>
+                </div>
+            </div>
+        </div>  
+    </div>
+
+    <div class="tab-pane fade" id="ex1-tabs-3" role="tabpanel" aria-labelledby="ex1-tab-3">
+        Tabla de contentenido 3 "Consentimiento Informado"
+        <div class="accordion" id="accordionExample3">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundred">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundred" aria-expanded="false"
+                        aria-controls="collapseTheeHundred">
+                        Accordion Item #300
+                    </button>
+                </h2>
+                <div id="collapseTheeHundred" class="accordion-collapse collapse" aria-labelledby="headingTheeHundred"
+                    data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundred</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredOne">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredOne" aria-expanded="false"
+                        aria-controls="collapseTheeHundredOne">
+                        Accordion Item #301
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredOne" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredOne" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredOne</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredTwo">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredTwo" aria-expanded="false"
+                        aria-controls="collapseTheeHundredTwo">
+                        Accordion Item #302
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredTwo" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredTwo" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredTwo</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredThree">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredThree" aria-expanded="false"
+                        aria-controls="collapseTheeHundredThree">
+                        Accordion Item #303
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredThree" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredThree" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredThree</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredFour">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredFour" aria-expanded="false"
+                        aria-controls="collapseTheeHundredFour">
+                        Accordion Item #304
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredFour" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredFour" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredFour</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredFive">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredFive" aria-expanded="false"
+                        aria-controls="collapseTheeHundredFive">
+                        Accordion Item #305
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredFive" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredFive" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredFive</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredSix">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredSix" aria-expanded="false"
+                        aria-controls="collapseTheeHundredSix">
+                        Accordion Item #306
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredSix" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredSix" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredSix</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredSeven">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredSeven" aria-expanded="false"
+                        aria-controls="collapseTheeHundredSeven">
+                        Accordion Item #307
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredSeven" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredSeven" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredSeven</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredEight">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredEight" aria-expanded="false"
+                        aria-controls="collapseTheeHundredEight">
+                        Accordion Item #308
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredEight" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredEight" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredEight</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredNine">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredNine" aria-expanded="false"
+                        aria-controls="collapseTheeHundredNine">
+                        Accordion Item #309
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredNine" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredNine" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredNine</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredTen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredTen" aria-expanded="false"
+                        aria-controls="collapseTheeHundredTen">
+                        Accordion Item #310
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredTen" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredTen" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredTen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredEleven">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredEleven" aria-expanded="false"
+                        aria-controls="collapseTheeHundredEleven">
+                        Accordion Item #311
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredEleven" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredEleven" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredEleven</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredTwelve">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredTwelve" aria-expanded="false"
+                        aria-controls="collapseTheeHundredTwelve">
+                        Accordion Item #312
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredTwelve" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredTwelve" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredTwelve</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredThirteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredThirteen" aria-expanded="false"
+                        aria-controls="collapseTheeHundredThirteen">
+                        Accordion Item #313
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredThirteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredThirteen" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredThirteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredFourteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredFourteen" aria-expanded="false"
+                        aria-controls="collapseTheeHundredFourteen">
+                        Accordion Item #314
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredFourteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredFourteen" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredFourteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredFifteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredFifteen" aria-expanded="false"
+                        aria-controls="collapseTheeHundredFifteen">
+                        Accordion Item #315
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredFifteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredFifteen" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredFifteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredSixteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredSixteen" aria-expanded="false"
+                        aria-controls="collapseTheeHundredSixteen">
+                        Accordion Item #316
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredSixteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredSixteen" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredSixteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredSeventeen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredSeventeen" aria-expanded="false"
+                        aria-controls="collapseTheeHundredSeventeen">
+                        Accordion Item #317
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredSeventeen" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredSeventeen" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredSeventeen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredEighteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredEighteen" aria-expanded="false"
+                        aria-controls="collapseTheeHundredEighteen">
+                        Accordion Item #318
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredEighteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredEighteen" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredEight</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredNineteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredNineteen" aria-expanded="false"
+                        aria-controls="collapseTheeHundredNineteen">
+                        Accordion Item #319
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredNineteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredNineteen" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredNineteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredTwenty">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredTwenty" aria-expanded="false"
+                        aria-controls="collapseTheeHundredTwenty">
+                        Accordion Item #320
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredTwenty" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredTwenty" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredTwenty</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredTwentyOne">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredTwentyOne" aria-expanded="false"
+                        aria-controls="collapseTheeHundredTwentyOne">
+                        Accordion Item #321
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredTwentyOne" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredTwentyOne" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredTwentyOne</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredTwentyTwo">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredTwentyTwo" aria-expanded="false"
+                        aria-controls="collapseTheeHundredTwentyTwo">
+                        Accordion Item #322
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredTwentyTwo" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredTwentyTwo" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredTwentyTwo</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTheeHundredTwentyThree">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseTheeHundredTwentyThree" aria-expanded="false"
+                        aria-controls="collapseTheeHundredTwentyThree">
+                        Accordion Item #323
+                    </button>
+                </h2>
+                <div id="collapseTheeHundredTwentyThree" class="accordion-collapse collapse"
+                    aria-labelledby="headingTheeHundredTwentyThree" data-mdb-parent="#accordionExample3">
+                    <div class="accordion-body">
+                        <p>Contenido TheeHundredTwentyThree</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade" id="ex1-tabs-4" role="tabpanel" aria-labelledby="ex1-tab-4">
+        Tabla de contenido 4 "Descripción Quirúrgica"
+        <div class="accordion" id="accordionExample4">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundred">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundred" aria-expanded="false"
+                        aria-controls="collapseFourHundred">
+                        Accordion Item #400
+                    </button>
+                </h2>
+                <div id="collapseFourHundred" class="accordion-collapse collapse" aria-labelledby="headingFourHundred"
+                    data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundred</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredOne">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredOne" aria-expanded="false"
+                        aria-controls="collapseFourHundredOne">
+                        Accordion Item #401
+                    </button>
+                </h2>
+                <div id="collapseFourHundredOne" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredOne" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredOne</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredTwo">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredTwo" aria-expanded="false"
+                        aria-controls="collapseFourHundredTwo">
+                        Accordion Item #402
+                    </button>
+                </h2>
+                <div id="collapseFourHundredTwo" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredTwo" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredTwo</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredThree">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredThree" aria-expanded="false"
+                        aria-controls="collapseFourHundredThree">
+                        Accordion Item #403
+                    </button>
+                </h2>
+                <div id="collapseFourHundredThree" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredThree" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredThree</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredFour">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredFour" aria-expanded="false"
+                        aria-controls="collapseFourHundredFour">
+                        Accordion Item #404
+                    </button>
+                </h2>
+                <div id="collapseFourHundredFour" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredFour" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredFour</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredFive">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredFive" aria-expanded="false"
+                        aria-controls="collapseFourHundredFive">
+                        Accordion Item #405
+                    </button>
+                </h2>
+                <div id="collapseFourHundredFive" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredFive" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredFive</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredSix">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredSix" aria-expanded="false"
+                        aria-controls="collapseFourHundredSix">
+                        Accordion Item #406
+                    </button>
+                </h2>
+                <div id="collapseFourHundredSix" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredSix" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredSix</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredSeven">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredSeven" aria-expanded="false"
+                        aria-controls="collapseFourHundredSeven">
+                        Accordion Item #407
+                    </button>
+                </h2>
+                <div id="collapseFourHundredSeven" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredSeven" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredSeven</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredEight">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredEight" aria-expanded="false"
+                        aria-controls="collapseFourHundredEight">
+                        Accordion Item #408
+                    </button>
+                </h2>
+                <div id="collapseFourHundredEight" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredEight" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredEight</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredNine">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredNine" aria-expanded="false"
+                        aria-controls="collapseFourHundredNine">
+                        Accordion Item #409
+                    </button>
+                </h2>
+                <div id="collapseFourHundredNine" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredNine" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredNine</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredTen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredTen" aria-expanded="false"
+                        aria-controls="collapseFourHundredTen">
+                        Accordion Item #410
+                    </button>
+                </h2>
+                <div id="collapseFourHundredTen" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredTen" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredTen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredEleven">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredEleven" aria-expanded="false"
+                        aria-controls="collapseFourHundredEleven">
+                        Accordion Item #411
+                    </button>
+                </h2>
+                <div id="collapseFourHundredEleven" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredEleven" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredEleven</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredTwelve">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredTwelve" aria-expanded="false"
+                        aria-controls="collapseFourHundredTwelve">
+                        Accordion Item #412
+                    </button>
+                </h2>
+                <div id="collapseFourHundredTwelve" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredTwelve" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredTwelve</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredThirteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredThirteen" aria-expanded="false"
+                        aria-controls="collapseFourHundredThirteen">
+                        Accordion Item #413
+                    </button>
+                </h2>
+                <div id="collapseFourHundredThirteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredThirteen" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredThirteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredFourteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredFourteen" aria-expanded="false"
+                        aria-controls="collapseFourHundredFourteen">
+                        Accordion Item #414
+                    </button>
+                </h2>
+                <div id="collapseFourHundredFourteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredFourteen" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredFourteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredFifteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredFifteen" aria-expanded="false"
+                        aria-controls="collapseFourHundredFifteen">
+                        Accordion Item #415
+                    </button>
+                </h2>
+                <div id="collapseFourHundredFifteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredFifteen" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredFifteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredSixteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredSixteen" aria-expanded="false"
+                        aria-controls="collapseFourHundredSixteen">
+                        Accordion Item #416
+                    </button>
+                </h2>
+                <div id="collapseFourHundredSixteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredSixteen" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredSixteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredSeventeen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredSeventeen" aria-expanded="false"
+                        aria-controls="collapseFourHundredSeventeen">
+                        Accordion Item #417
+                    </button>
+                </h2>
+                <div id="collapseFourHundredSeventeen" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredSeventeen" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredSeventeen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredEighteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredEighteen" aria-expanded="false"
+                        aria-controls="collapseFourHundredEighteen">
+                        Accordion Item #418
+                    </button>
+                </h2>
+                <div id="collapseFourHundredEighteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredEighteen" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredEighteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredNineteen">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredNineteen" aria-expanded="false"
+                        aria-controls="collapseFourHundredNineteen">
+                        Accordion Item #419
+                    </button>
+                </h2>
+                <div id="collapseFourHundredNineteen" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredNineteen" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredNineteen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredTwenty">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredTwenty" aria-expanded="false"
+                        aria-controls="collapseFourHundredTwenty">
+                        Accordion Item #420
+                    </button>
+                </h2>
+                <div id="collapseFourHundredTwenty" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredTwenty" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredTwenty</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredTwentyOne">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredTwentyOne" aria-expanded="false"
+                        aria-controls="collapseFourHundredTwentyOne">
+                        Accordion Item #421
+                    </button>
+                </h2>
+                <div id="collapseFourHundredTwentyOne" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredTwentyOne" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredTwentyOne</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredTwentyTwo">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredTwentyTwo" aria-expanded="false"
+                        aria-controls="collapseFourHundredTwentyTwo">
+                        Accordion Item #422
+                    </button>
+                </h2>
+                <div id="collapseFourHundredTwentyTwo" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredTwentyTwo" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredTwentyTwo</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFourHundredTwentyThree">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFourHundredTwentyThree" aria-expanded="false"
+                        aria-controls="collapseFourHundredTwentyThree">
+                        Accordion Item #423
+                    </button>
+                </h2>
+                <div id="collapseFourHundredTwentyThree" class="accordion-collapse collapse"
+                    aria-labelledby="headingFourHundredTwentyThree" data-mdb-parent="#accordionExample4">
+                    <div class="accordion-body">
+                        <p>Contenido FourHundredTwentyThree</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade" id="ex1-tabs-5" role="tabpanel" aria-labelledby="ex1-tab-5">
+        Tabla de contenido 5 "Recomendaciones de Salida"
+        <div class="accordion" id="accordionExample5">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveHundred">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFiveHundred" aria-expanded="false"
+                        aria-controls="collapseFiveHundred">
+                        Accordion Item #500
+                    </button>
+                </h2>
+                <div id="collapseFiveHundred" class="accordion-collapse collapse" aria-labelledby="headingFiveHundred"
+                    data-mdb-parent="#accordionExample5">
+                    <div class="accordion-body">
+                        <p>Contenido FiveHundred</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveHundredOne">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFiveHundredOne" aria-expanded="false"
+                        aria-controls="collapseFiveHundredOne">
+                        Accordion Item #501
+                    </button>
+                </h2>
+                <div id="collapseFiveHundredOne" class="accordion-collapse collapse"
+                    aria-labelledby="headingFiveHundredOne" data-mdb-parent="#accordionExample5">
+                    <div class="accordion-body">
+                        <p>Contenido FiveHundredOne</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveHundredTwo">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFiveHundredTwo" aria-expanded="false"
+                        aria-controls="collapseFiveHundredTwo">
+                        Accordion Item #502
+                    </button>
+                </h2>
+                <div id="collapseFiveHundredTwo" class="accordion-collapse collapse"
+                    aria-labelledby="headingFiveHundredTwo" data-mdb-parent="#accordionExample5">
+                    <div class="accordion-body">
+                        <p>Contenido FiveHundredTwo</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFiveHundredThree">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseFiveHundredThree" aria-expanded="false"
+                        aria-controls="collapseFiveHundredThree">
+                        Accordion Item #503
+                    </button>
+                </h2>
+                <div id="collapseFiveHundredThree" class="accordion-collapse collapse"
+                    aria-labelledby="headingFiveHundredThree" data-mdb-parent="#accordionExample5">
+                    <div class="accordion-body">
+                        <p>Contenido FiveHundredThree</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredFour">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredFour" aria-expanded="false"
+                            aria-controls="collapseFiveHundredFour">
+                            Accordion Item #504
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredFour" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredFour" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredFour</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredFive">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredFive" aria-expanded="false"
+                            aria-controls="collapseFiveHundredFive">
+                            Accordion Item #505
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredFive" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredFive" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredFive</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredSix">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredSix" aria-expanded="false"
+                            aria-controls="collapseFiveHundredSix">
+                            Accordion Item #506
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredSix" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredSix" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredSix</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredSeven">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredSeven" aria-expanded="false"
+                            aria-controls="collapseFiveHundredSeven">
+                            Accordion Item #507
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredSeven" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredSeven" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredSeven</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredEight">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredEight" aria-expanded="false"
+                            aria-controls="collapseFiveHundredEight">
+                            Accordion Item #508
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredEight" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredEight" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredEight</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredNine">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredNine" aria-expanded="false"
+                            aria-controls="collapseFiveHundredNine">
+                            Accordion Item #509
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredNine" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredNine" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredNine</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredTen">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredTen" aria-expanded="false"
+                            aria-controls="collapseFiveHundredTen">
+                            Accordion Item #510
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredTen" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredTen" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredTen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredEleven">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredEleven" aria-expanded="false"
+                            aria-controls="collapseFiveHundredEleven">
+                            Accordion Item #511
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredEleven" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredEleven" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredEleven</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredTwelve">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredTwelve" aria-expanded="false"
+                            aria-controls="collapseFiveHundredTwelve">
+                            Accordion Item #512
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredTwelve" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredTwelve" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredTwelve</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredThirteen">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredThirteen" aria-expanded="false"
+                            aria-controls="collapseFiveHundredThirteen">
+                            Accordion Item #513
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredThirteen" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredThirteen" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredThirteen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredFourteen">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredFourteen" aria-expanded="false"
+                            aria-controls="collapseFiveHundredFourteen">
+                            Accordion Item #514
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredFourteen" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredFourteen" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredFourteen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredSixteen">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredSixteen" aria-expanded="false"
+                            aria-controls="collapseFiveHundredSixteen">
+                            Accordion Item #515
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredSixteen" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredSixteen" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredSixteen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredSeventeen">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredSeventeen" aria-expanded="false"
+                            aria-controls="collapseFiveHundredSeventeen">
+                            Accordion Item #517
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredSeventeen" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredSeventeen" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredSeventeen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredEighteen">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredEighteen" aria-expanded="false"
+                            aria-controls="collapseFiveHundredEighteen">
+                            Accordion Item #518
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredEighteen" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredEighteen" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredEighteen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredNineteen">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredNineteen" aria-expanded="false"
+                            aria-controls="collapseFiveHundredNineteen">
+                            Accordion Item #519
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredNineteen" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredNineteen" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredNineteen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredTwenty">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredTwenty" aria-expanded="false"
+                            aria-controls="collapseFiveHundredTwenty">
+                            Accordion Item #520
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredTwenty" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredTwenty" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredTwenty</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredTwentyOne">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredTwentyOne" aria-expanded="false"
+                            aria-controls="collapseFiveHundredTwentyOne">
+                            Accordion Item #521
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredTwentyOne" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredTwentyOne" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredTwentyOne</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredTwentyTwo">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredTwentyTwo" aria-expanded="false"
+                            aria-controls="collapseFiveHundredTwentyTwo">
+                            Accordion Item #522
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredTwentyTwo" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredTwentyTwo" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredTwentyTwo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredTwentyThree">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredTwentyThree" aria-expanded="false"
+                            aria-controls="collapseFiveHundredTwentyThree">
+                            Accordion Item #523
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredTwentyThree" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredTwentyThree" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredTwentyThree</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFiveHundredTwentyFour">
+                        <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#collapseFiveHundredTwentyFour" aria-expanded="false"
+                            aria-controls="collapseFiveHundredTwentyFour">
+                            Accordion Item #524
+                        </button>
+                    </h2>
+                    <div id="collapseFiveHundredTwentyFour" class="accordion-collapse collapse"
+                        aria-labelledby="headingFiveHundredTwentyFour" data-mdb-parent="#accordionExample5">
+                        <div class="accordion-body">
+                            <p>Contenido FiveHundredTwentyFour</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade" id="ex1-tabs-6" role="tabpanel" aria-labelledby="ex1-tab-6">
+        Tabla de contenido 6 "Consulta externa"
+        <div class="accordion" id="accordionExample6">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingSixHundred">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseSixHundred" aria-expanded="false"
+                        aria-controls="collapseSixHundred">
+                        Accordion Item #600
+                    </button>
+                </h2>
+                <div id="collapseSixHundred" class="accordion-collapse collapse" aria-labelledby="headingSixHundred"
+                    data-mdb-parent="#accordionExample6">
+                    <div class="accordion-body">
+                        <p>Contenido SixHundred</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingSevenHundred">
+                    <button class="accordion-button collapsed" type="button" data-mdb-toggle="collapse"
+                        data-mdb-target="#collapseSevenHundred" aria-expanded="false"
+                        aria-controls="collapseSevenHundred">
+                        Accordion Item #600
+                    </button>
+                </h2>
+                <div id="collapseSevenHundred" class="accordion-collapse collapse" aria-labelledby="headingSevenHundred"
+                    data-mdb-parent="#accordionExample6">
+                    <div class="accordion-body">
+                        <p>Contenido SevenHundred</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- Tabs content -->
+
+
+    {% include 'inicio/pie.html' %}
+    

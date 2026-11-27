@@ -1,0 +1,75 @@
+<!-- Para manejar pagina no encontrada con UskoKruM2010 37m:52s https://www.youtube.com/watch?v=-1DmVCPB6H8 -->
+
+{% include 'inicio/cabecera.html' %}
+<main>
+    <!--   Me apoyo en el video de develoteca: https://www.youtube.com/watch?v=TjaG7243BF0
+      En esta pagina Emprimos explica muy bien pagWeb con bootstrap 5 https://www.youtube.com/watch?v=A5MF1mwmgRI&list=PLzrZm3wFgD-BWFoNav-JlOnRbSwoKD3WD&index=38 -->
+    <!-- Se mostrará carrusel de las imagenes de laparoscopia y un texto -->
+
+    <div class="container-fluid my-4 mt-2">
+        <div class="row align-items-center">
+            <div class="col-md-6 mt-5">
+
+                <!-- Va el carrusel -->
+                <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="{{ url_for('static', filename='img/carrusel_1.jpg') }}" class="d-block w-100"
+                                alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="{{ url_for('static', filename='img/carrusel_2.jpg') }}" class="d-block w-100"
+                                alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="{{ url_for('static', filename='img/carrusel_3.jpg') }}" class="d-block w-100"
+                                alt="...">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-md-6 mt-5">
+                <h1 class="display-4 font-weight-light">Telemedicina</h1>
+                <hr class="bg-info">
+                <h6 class="b-3">
+                    "Consulta médica profesional online"
+                    <br>
+                    "Solicita una Teleconsulta desde tu sitio de trabajo, sin moverte de tu casa o desde cualquier lugar
+                    donde te
+                    encuentres, sin tener que asistir a una sala de espera de un consultorio"
+                </h6>
+            </div>
+        </div>
+    </div>
+
+    <div class="card text-center">
+        <br>
+        <h3>Hospital en Casa</h3>
+        <p class="lead mb-0">Sin perdida de tiempo, consulta personalizada</p>
+        <p class="lead mt-0 pt-0">Puedes escoger el día y la hora de tu consulta</p>
+        <div class="container text-center mb-4">
+            <a class="btn btn-outline-primary" href="/profesional">Profesinal</a>
+            <a class="btn btn-outline-warning" href="/teleconsulta">Teleconsulta</a>
+            <a class="btn btn-outline-dark" href="/mi_agenda">Mi agenda</a>
+        </div>
+    </div>
+
+    <div class="container text-center">
+        <div class="row my-5">
+            <div class="col-sm-3 p-2">
+                <a class="btn btn-outline-primary" href="/gin_obs">Ginecologia</a>
+            </div>
+            <div class="col-sm-3 p-2">
+                <a class="btn btn-outline-primary" href="/videolap">Videolap</a>
+            </div>
+            <div class="col-sm-3 p-2">
+                <a class="btn btn-outline-primary" href="/salud_tic">Salud y TIC</a>
+            </div>
+            <div class="col-sm-3 p-2">
+                <a class="btn btn-outline-primary" href="/destacado">Destacado</a>
+            </div>
+        </div>
+    </div>
+</main>
+{% include 'inicio/pie.html' %}
